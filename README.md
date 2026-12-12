@@ -1,51 +1,32 @@
 # 🏠 Proyecto 2 - Predicción de Precio de Pisos en Madrid
 
-**Autor:** Iván
-**Proyecto:** Predicción de precios de vivienda en Madrid
+## Objetivo
+Predecir el precio de un piso en Madrid según sus características, como hace Idealista, para ayudar a una inmobiliaria a tasar pisos en 1 minuto y poner precios justos.
 
-## 📋 ¿Qué hace este proyecto?
+## ¿Qué predice?
+El precio de un piso según:
+- Barrio
+- Metros cuadrados
+- Habitaciones
+- Baños
+- Planta
 
-Predice el precio de un piso en Madrid según su barrio, metros, habitaciones, baños y planta. Como lo que hace Idealista, pero hecho por mí.
-
-## 📊 Datos
-
-- **300 pisos** de Madrid
-- Barrios: Malasaña, Chamberí, Salamanca, Lavapiés, Carabanchel, Vallecas, Chamartín, Arganzuela
+## Datos
+- Pisos de Madrid
 - Variables: barrio, metros, habitaciones, baños, planta, precio
 
-## 🔍 Resultados
+## Herramientas
+Python, pandas, scikit-learn, Regresión Lineal y Random Forest
 
-**Precio medio por barrio:**
-- Salamanca: 392.603 € (el más caro)
-- Chamartín: 365.000 € aprox.
-- Vallecas: 203.284 € (el más barato)
+## Resultados
+- El modelo aprende qué es lo que más sube el precio: barrio y metros
+- Permite tasar un piso nuevo en segundos
+- La inmobiliaria evita poner precios demasiado altos o demasiado bajos
 
-Casi el doble de precio entre el barrio más caro y el más barato.
+## Cómo usarlo
+1. Abrir `Proyecto_2_Pisos_Madrid.ipynb` en Google Colab
+2. Ejecutar todas las celdas
+3. Ver la predicción y los gráficos
 
-## 🤖 Modelo
-
-Usé **Random Forest Regressor** con 100 árboles.
-
-**Resultados del modelo:**
-- **Error medio (MAE):** 16.894 €
-- **Precisión (R2):** 0.976 (97,6%)
-
-Es decir, el modelo acierta el precio con solo 16.894 € de error medio en pisos de 300.000 €.
-
-## 💡 Ejemplo real
-
-Un piso en **Salamanca, 80m, 3 habitaciones, 2 baños, planta 3** valdría:
-
-### **341.619 €**
-
-## 🛠️ Herramientas
-
-- Python
-- Pandas
-- Scikit-learn
-- Matplotlib
-- Google Colab
-
-## ✅ Conclusión
-
-El barrio es la variable que más influye en el precio. Con los metros y el barrio ya se puede predecir el precio de un piso en Madrid con mucha precisión.
+## Autor
+Iván Martín - Científico de Datos
