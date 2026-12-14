@@ -27,6 +27,6 @@ Python, pandas, scikit-learn, Regresión Lineal y Random Forest
 1. Abrir `Proyecto_2_Pisos_Madrid.ipynb` en Google Colab
 2. Ejecutar todas las celdas
 3. Ver la predicción y los gráficos
-
+<img src="grafico2_animado.gif" width="600">
 ## Autor
 Iván Martín - Científico de Datos
